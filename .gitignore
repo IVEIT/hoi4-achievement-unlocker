@@ -1,0 +1,16 @@
+# Local build output (the executable is distributed through GitHub Releases)
+Hoi4AchievementUnlocker.exe
+build/
+dist/
+*.spec
+
+# Runtime configuration
+config.json
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Game backups are never part of the repository
+*.unlocker.bak
+hoi4.exe.backup
